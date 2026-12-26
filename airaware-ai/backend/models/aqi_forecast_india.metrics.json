@@ -1,0 +1,63 @@
+{
+  "trained_at": "2026-12-25T10:36:25.899615+00:00",
+  "input_file": "backend/data/openmeteo_new_delhi_20261225T151202_india_aqi.csv",
+  "rows": 2017,
+  "aqi_source": "India AQI derived with CPCB pollutant breakpoints and averaging periods from Open-Meteo CAMS Global pollutant estimates for New Delhi; gridded data, not an official CPCB or ground-station observation",
+  "aqi_standard": "India AQI",
+  "horizons": {
+    "1": {
+      "model_name": "Persistence baseline",
+      "strategy": "persistence",
+      "validation_rmse": 2.6594825966941773,
+      "validation_persistence_rmse": 2.6594825966941773,
+      "test_metrics": {
+        "mae": 5.102310231023102,
+        "rmse": 6.922007759251785,
+        "r2": 0.9926757186318204
+      },
+      "persistence_baseline": {
+        "mae": 5.102310231023102,
+        "rmse": 6.922007759251785,
+        "r2": 0.9926757186318204
+      },
+      "test_rows": 303,
+      "training_rows": 1713
+    },
+    "6": {
+      "model_name": "Persistence baseline",
+      "strategy": "persistence",
+      "validation_rmse": 13.891606969175543,
+      "validation_persistence_rmse": 13.891606969175543,
+      "test_metrics": {
+        "mae": 27.380794701986755,
+        "rmse": 35.3748610555856,
+        "r2": 0.8081745572838885
+      },
+      "persistence_baseline": {
+        "mae": 27.380794701986755,
+        "rmse": 35.3748610555856,
+        "r2": 0.8081745572838885
+      },
+      "test_rows": 302,
+      "training_rows": 1709
+    },
+    "24": {
+      "model_name": "Persistence baseline",
+      "strategy": "persistence",
+      "validation_rmse": 45.53641638723127,
+      "validation_persistence_rmse": 45.53641638723127,
+      "test_metrics": {
+        "mae": 83.85284280936455,
+        "rmse": 109.30748872012842,
+        "r2": -0.8344110071106265
+      },
+      "persistence_baseline": {
+        "mae": 83.85284280936455,
+        "rmse": 109.30748872012842,
+        "r2": -0.8344110071106265
+      },
+      "test_rows": 299,
+      "training_rows": 1694
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "trained_at": "2026-12-25T09:43:58.464195+00:00",
+  "input_file": "backend/data/openmeteo_new_delhi_20261225T151202.csv",
+  "rows": 2040,
+  "aqi_source": "Open-Meteo CAMS Global historical model estimate for New Delhi; U.S. AQI; gridded data, not a ground-station observation",
+  "horizons": {
+    "1": {
+      "model_name": "Persistence baseline",
+      "strategy": "persistence",
+      "validation_rmse": 1.6239627156929386,
+      "validation_persistence_rmse": 1.6239627156929386,
+      "test_metrics": {
+        "mae": 1.4215686274509804,
+        "rmse": 1.8985718746991627,
+        "r2": 0.9951596329582648
+      },
+      "persistence_baseline": {
+        "mae": 1.4215686274509804,
+        "rmse": 1.8985718746991627,
+        "r2": 0.9951596329582648
+      },
+      "test_rows": 306,
+      "training_rows": 1733
+    },
+    "6": {
+      "model_name": "XGBoost",
+      "strategy": "model",
+      "validation_rmse": 7.229536444654653,
+      "validation_persistence_rmse": 8.770853370821964,
+      "test_metrics": {
+        "mae": 6.805094242095947,
+        "rmse": 8.317647387130608,
+        "r2": 0.9067560434341431
+      },
+      "persistence_baseline": {
+        "mae": 8.308196721311475,
+        "rmse": 10.836489662096362,
+        "r2": 0.8417306179163024
+      },
+      "test_rows": 305,
+      "training_rows": 1729
+    },
+    "24": {
+      "model_name": "Persistence baseline",
+      "strategy": "persistence",
+      "validation_rmse": 24.459454218405032,
+      "validation_persistence_rmse": 24.459454218405032,
+      "test_metrics": {
+        "mae": 29.75907590759076,
+        "rmse": 38.228555325099904,
+        "r2": -0.9757234769727743
+      },
+      "persistence_baseline": {
+        "mae": 29.75907590759076,
+        "rmse": 38.228555325099904,
+        "r2": -0.9757234769727743
+      },
+      "test_rows": 303,
+      "training_rows": 1713
+    }
+  }
+}
